@@ -27,7 +27,7 @@ npm run dev
 ```
 
 ### Live Demo
-🔗 [View Live](https://analytics-dashboard.vercel.app)
+🔗 [View Live](https://analytics-dashboard-omega-one.vercel.app)
 
 
 ## API Used 🌐
